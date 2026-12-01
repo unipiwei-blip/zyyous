@@ -592,8 +592,6 @@ ul { list-style: none; }
 .article-body h2 {
   font-size: 19px;
   margin: 30px 0 14px;
-  padding-left: 12px;
-  border-left: 4px solid var(--red);
   letter-spacing: 1px;
   text-indent: 2em;
 }
