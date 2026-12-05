@@ -595,6 +595,13 @@ ul { list-style: none; }
   letter-spacing: 1px;
   text-indent: 2em;
 }
+.article-body h3 {
+  font-size: 17px;
+  margin: 24px 0 12px;
+  letter-spacing: 1px;
+  text-indent: 2em;
+  color: var(--red-deep);
+}
 .article-source {
   margin-top: 30px;
   padding: 20px 24px;
